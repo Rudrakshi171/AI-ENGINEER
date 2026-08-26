@@ -8,22 +8,22 @@
 
 
 
-
 # 1. list : list is a collection of items that are ordered and changeable(mutable). It allows duplicate members. Lists are written with square brackets.
 
 # a=[24,26,28,30]
 # print(a)
 
+# print(id(a))  It print the memory address.
 
 # print(type(a))  # <class 'list'>
 
-# 1.Also you can  acess the elements of a list by using the index number bcz of its ordered nature. The index number starts from 0.
+# i.Also you can  acess the elements of a list by using the index number bcz of its ordered nature. The index number starts from 0.
 
 # print(a[0])
 # print(a[-1])
 
 
-# 2.Mutability of list: Lists are mutable, meaning that you can change, add, and remove items in a list after it has been created.
+# ii.Mutability of list: Lists are mutable, meaning that you can change, add, and remove items in a list after it has been created.
 
 # Example of mutability of list:
 
@@ -34,25 +34,25 @@
 
 # print(f"Modified list: {b}")
 
-# 3. list allow duplicate members: Lists can have items with the same value.
+# iii. list allow duplicate members: Lists can have items with the same value.
 
 # b=['moon',10045.23,True,'moon']
 # print(f"List with duplicate members: {b}")
 
 
-# 4. Traversing a list: You can traverse through the list items by using a for loop.
+# iv. Traversing a list: You can traverse through the list items by using a for loop.
 
 
 # It can be done in two ways:
 
-# 1 traversing on values of list:
+#   traversing on values of list:
 
 # l1=[5,10,15,20,25,30]
 
 # for i in l1:
 #     print(i)
 
-# 2. traversing on index of list:
+#  traversing on index of list:
 
 # l1=[5,10,15,20,25,30]
 

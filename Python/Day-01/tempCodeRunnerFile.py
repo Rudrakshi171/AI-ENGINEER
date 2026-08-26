@@ -1,0 +1,2 @@
+del str
+# print(str)

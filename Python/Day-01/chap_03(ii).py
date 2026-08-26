@@ -115,3 +115,53 @@ print(bool(1))
 print(bool(-1))
 print(bool("hello"))
 print(bool(45454))
+
+# 1.Find the length of string without using len() function.
+# s1=input("Enter the string : ")
+# count=0
+# for i in s1:
+#     count+=1
+# print(count)
+
+
+# s1=input("Enter the string : ")
+# s2=""
+# for i in s1:
+#     if(i!='@'):
+#       s2+=i
+
+#     else:
+#        break  
+
+# print(s2)    
+
+
+# Wap to check whether a given string is pailindrome or not .
+
+# str1=input("Enter the string: ")
+# flag=True
+# for i in range(0,len(str1)):
+#     if(str1[i]!=str1[len-i-1]):
+#         flag=False
+#         print("Not a pailindrome")
+# if flag:
+#     print("pailindrome")
+
+
+#  Write a program to count the number of words in a string without split()
+str1=input("Enter the string : ")
+l=[]
+tem=''
+for i in str1:
+    if i!=' ':
+      tem+=(i)
+    else:
+       l.append(tem)
+       temp='' 
+      
+l.append(temp)
+print(l)    
+
+
+
+    
