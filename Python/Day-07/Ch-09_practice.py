@@ -27,28 +27,28 @@
 
 # Problem 3 : Find the greatest element and print its index.
 
-a= [4, 8, 2, 9, 1]
-greatest_no=a[0]
-for i in a:
-    if(i>=greatest_no):
-        greatest_no=i
-print(f"The greatest element is: {greatest_no}")
-print(f"Index of the greatest element is: {a.index(greatest_no)}")
+# a= [4, 8, 2, 9, 1]
+# greatest_no=a[0]
+# for i in a:
+#     if(i>=greatest_no):
+#         greatest_no=i
+# print(f"The greatest element is: {greatest_no}")
+# print(f"Index of the greatest element is: {a.index(greatest_no)}")
 
-# Problem 4 : Find the second greatest element.
+# # Problem 4 : Find the second greatest element.
 
-a= [4, 8, 2, 9, 1]
+# a= [4, 8, 2, 9, 1]
 
-g_no=a[0]
-s_g_no=a[1]
+# g_no=a[0]
+# s_g_no=a[1]
 
-for i in a:
-    if(i>=g_no):
-        s_g_no=g_no
-        g_no=i
-    elif(i>=s_g_no and i!=g_no):
-        s_g_no=i
+# for i in a:
+#     if(i>=g_no):
+#         s_g_no=g_no
+#         g_no=i
+#     elif(i>=s_g_no and i!=g_no):
+#         s_g_no=i
 
-print(f"The second greatest element is: {s_g_no}")
+# print(f"The second greatest element is: {s_g_no}")
 
 

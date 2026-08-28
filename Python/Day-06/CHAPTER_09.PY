@@ -123,7 +123,7 @@ l2=[22,33,44,55,66,70,77,88,90,22]
 
 # print(l2.index(22))  # it will return the index of first occurrence of 22 in the list l2
 
-# extend() : This method is used to add all the items from another iterable (like a list, tuple, or set) to the end of the list.
+# extend() : This method is used to add all the items from another iterable (like a list, tuple,string,  or set) to the end of the list.
 
 # l3=[100,200,300]
 
@@ -144,3 +144,66 @@ l2_copy.append(1000)
 print(l2_copy)  # it will return a new list that contains the same elements as the original list l2 but with 1000 added to the end of the list
 
 print(l2)  # it will return the original list l2 without any changes
+
+
+# Operators work on list 
+#  airthmetic(*,+)
+# concatenation
+# Membership
+# loops
+
+
+
+# List comprehension : Shortcut way of creating list.
+
+# add 1 to 10 numbers to a list
+
+# l=[i for i in range(1,11)]
+# print(l)
+
+#1
+# v=[2,3,4,5]
+# s=-3
+# l=[i*s for i in v]
+# print(l)
+
+
+# 2
+# l=[1,2,3,4,5]
+
+# s=[i*i for i in l]
+# print(s)
+
+
+# 3
+# s=[i for i in range(1,51) if i%5==0]
+# print(s)
+
+
+# 4
+# basket=['apple','guava','cherry','banana']
+# my_fruit = ['apple','kiwi','grapes','banana']
+# new_list=[i for i in my_fruit if i in basket and i.startswith('a')]
+# print(new_list)
+
+
+
+
+# l1=[1,2,3,4]
+# l2=[5,6,7,8]
+# l3=[i*j for i in l1 for j in l2]
+# print(l3)
+
+
+# zip function
+# It is used to combine each letter from differnt list respectively and keep them into tuple.
+# # 
+# l1=[2,3,4,5,6] 
+# l2=[-2,-4,-6,-8]
+# print(list(zip(l1,l2)))
+
+
+#  Note : In python , you can store object in the list.
+
+l5=[print,int,input]
+print(l5)
