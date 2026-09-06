@@ -1,8 +1,17 @@
 # Dictionary
 
-# A dictionary stores data as key: value pairs — like a real dictionary where you look up a word (key) to find its meaning (value)
+# A dictionary stores data as key: value pairs — like a real dictionary where you look up a word (key) to find its meaning (value).
 
-# d={20:40,30:60,40:80,50:100}
+# Characterstics
+# mutable
+# indexing has no meaning.
+# keys can not be dublicated.
+# keys can not be mutable items.
+
+# d={20:40,
+#   30:60,
+#   40:80,
+#  50:100}
 
 # Where key works as index in the dictionary if you want to acess individual value from dictionary then you can use keys bcz indexing do not work in this .
 
@@ -25,8 +34,12 @@
 # Dictionary method
 
 
-# d={20:40,30:60,40:80,50:100}
+# d={20:40,
+#    30:60,
+#    40:80,
+#    50:100}
 
+# print(d[20])
 
 # For empty the dictionary
 # d.clear()
@@ -75,24 +88,27 @@
 
 
 
-# Practice 2 
-d={1:23,2:45,3:67,4:78}
+# # Practice 2 
+# d={1:23,2:45,3:67,4:78}
 
-sum=0
-for i in d:
-    sum+=d[i]
-print(sum)    
+# sum=0
+# for i in d:
+#     sum+=d[i]
+# print(sum)    
 
 # Practice 3 
 
-# l1=["a","b","a","c","b","a"]
-# d={}
+l1=["a","b","a","c","b","a"]
+d={}
 
-# for i in range(0,len(l1)):
-#     count=0
-#     for j in range(0,len(l1)):
-#         if(l1[i]==l1[j]):
-#             count+=1
-#     d.setdefault(l1[i],count)        
+for i in range(0,len(l1)):
+    count=0
+    for j in range(0,len(l1)):
+        if(l1[i]==l1[j]):
+            count+=1
+    d.setdefault(l1[i],count)        
     
-# print(d)
+print(d)
+
+
+

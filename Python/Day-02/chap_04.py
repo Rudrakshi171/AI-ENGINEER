@@ -19,24 +19,24 @@
 
 # Airthmetic Operators: +, -, *, /, //, %, **
 
-# first=34
-# second=56
+first=34
+second=56
 
-# print(first+second)
-# print(first-second)
-# print(first*second)
-# print(first/second)
-# print(first//second) Integer Division
-# print(first%second)
-# print(first**second)
+print(first+second)
+print(first-second)
+print(first*second)
+print(first/second)
+print(first//second)  # Integer Division
+print(first%second)
+print(first**second)
 
 # Relational Operator
 
-# print(6>8)
-# print(6<9)
-# print(34>=34)
-# print(45<=123)
-# print(345!=345)
+print(6>8)
+print(6<9)
+print(34>=34)
+print(45<=123)
+print(345!=345)
 
 
 # Comparison Operators: ==, !=, >, <, >=, <=
@@ -74,12 +74,12 @@
 
 # Bitwise Operator
 
-# print(2 & 4)  # Bitwise and
-# print(2 | 4)  # Bitwise or
-# print(2 ^ 4)  # Bitwise Xor
-# print( ~3) # Bitwise Not
-# print(2 >> 4) # Bitwise left
-# print(2<<4) # Bitwise Right
+print(2 & 4)  # Bitwise and
+print(2 | 4)  # Bitwise or
+print(2 ^ 4)  # Bitwise Xor
+print( ~3) # Bitwise Not
+print(2 >> 4) # Bitwise left
+print(2<<4) # Bitwise Right
 
 
 # Membership Operator (in,not in): It tell the following thing is inside or not.

@@ -21,6 +21,8 @@
 
 
 #  Or 
+
+
 import random
 num=random.randint(1,200)
 attempt=0
@@ -33,12 +35,12 @@ while(True):
         
         break
     elif(num>guess_num):
-        print(f" Think above this number i.e {guess_num}") 
+        print(f" Think higher this number i.e {guess_num}") 
     
           
 
     elif(num<guess_num):
-        print(f" Think below this number i.e {guess_num} ") 
+        print(f" Think lower than  this number i.e {guess_num} ") 
         
            
 

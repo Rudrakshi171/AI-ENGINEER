@@ -3,30 +3,30 @@
 
 # problem 1 :User se number lo. Check karo positive hai, negative hai, ya zero.
 
-# i1=int(input("Enter a number: "))
+i1=int(input("Enter a number: "))
 
-# if i1>0:
-#     print("Positive number")
+if i1>0:
+    print("Positive number")
 
-# elif i1<0:
-#     print("Negative number")
+elif i1<0:
+    print("Negative number")
 
-# else:
-#     print("Zero")
+else:
+    print("Zero")
 
     
 # problem 2 :User se age lo. Print karo
 
 
-# age=int(input("Enter your age :"))
-# if age>0 and age<13:
-#     print("You are a child.")
-# elif age>=13 and age<20:
-#     print("You are a teenager.")
-# elif age>=20 and age<60:
-#     print("You are an adult.")
-# else:
-#     print("You are a senior citizen.")
+age=int(input("Enter your age :"))
+if age>0 and age<13:
+    print("You are a child.")
+elif age>=13 and age<20:
+    print("You are a teenager.")
+elif age>=20 and age<60:
+    print("You are an adult.")
+else:
+    print("You are a senior citizen.")
 
 
 # problem 3 : User se marks lo (0-100). Grade print karo:

@@ -12,13 +12,13 @@ a="hello ladies and Gentleman"
 # A positive index counts from the beginning of the string, with 0 being the first character, 1 being the second character, and so on.
 
 
-print(ord(a[3]))
+# print(ord(a[3]))
 
-print(ord(a[4]))
+# print(ord(a[4]))
 
-print(ord(a[5]))
+# print(ord(a[5]))
 
-print(a[25],a[-1])
+# print(a[25],a[-1])
 
 # slicing is a way to extract a portion of a string.
 
@@ -41,21 +41,21 @@ print(a[-1:-6:-1])
 
 # 1. int(): The int() function converts a value to an integer. If the value is a string, it must represent a valid integer (e.g., "42" or "-7"). If the value is a float, it will be truncated (not rounded) to the nearest whole number.
 
-a="-45"
+# a="-45"
 
-b=(int(a))
-
-
-print(a)
-print(type(a))
+# b=(int(a))
 
 
-print(b)
-print(type(b))
+# print(a)
+# print(type(a))
 
 
-print(int(True))
-print(int(False))
+# print(b)
+# print(type(b))
+
+
+# print(int(True))
+# print(int(False))
 
 # You can convert string if it holds valid integer.
 # You can convert float to int .
@@ -92,10 +92,10 @@ print(b)
 print(c)
 print(d)
 
-print(type(a))
-print(type(b))
-print(type(c))
-print(type(d))
+# print(type(a))
+# print(type(b))
+# print(type(c))
+# print(type(d))
 
 
 # bool() : the bool() function converts a value to a boolean (True or False). In Python, the following values are considered "falsy" and will be converted to False: None, False, 0, 0.0, 0j, Decimal(0), Fraction(0, 1), empty sequences (e.g., "", (), []), and empty mappings (e.g., {}). All other values are considered "truthy" and will be converted to True.
@@ -138,14 +138,14 @@ print(bool(45454))
 
 # Wap to check whether a given string is pailindrome or not .
 
-# str1=input("Enter the string: ")
-# flag=True
-# for i in range(0,len(str1)):
-#     if(str1[i]!=str1[len-i-1]):
-#         flag=False
-#         print("Not a pailindrome")
-# if flag:
-#     print("pailindrome")
+str1=input("Enter the string: ")
+flag=True
+for i in range(0,len(str1)):
+    if(str1[i]!=str1[len(str1)-i-1]):
+        flag=False
+        print("Not a pailindrome")
+if flag:
+    print("pailindrome")
 
 
 #  Write a program to count the number of words in a string without split()

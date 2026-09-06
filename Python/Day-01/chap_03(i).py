@@ -1,6 +1,6 @@
 # Strings in python
 
-# In python specifically, strings are a sequence of unicode characters ( It is 16 bit characters ). 
+# In python specifically, strings are a sequence of unicode characters . 
   
 
 # In python, string is a data type that is used to represent text. It is enclosed in either single quotes (' ') or double quotes (" "). Strings can be manipulated using various built-in methods and operators.
@@ -26,18 +26,21 @@
 # 2.min
 # 3.max
 # 4.sorted : Give output in the form of list.
-# print(sorted("Hello,string"))
+
+print(sorted("Hello,string"))
 
 
 # Accessing sub strings can be done using slicing. Slicing allows you to extract a portion of a string by specifying a start and end index.
 
-# print(greeting[0:5])
+greetings="Hello, ladies and Gentleman"
+
+print(greetings[0:5])
 
 # OR
 
-# print(greeting[:5])
+print(greetings[:5])
 
-# print(greeting[6:])
+print(greetings[6:])
 
 
 
@@ -67,26 +70,25 @@ greeting='hello,Rudrakshi hello'
 
 
 # 6. count(): This method returns the number of occurrences of a substring in a string.It takes the substring as an argument and returns an integer representing the count of occurrences.
-# print(greeting.count('hello'))
+print(greeting.count('hello'))
 
-# print(greeting.count('l'))
-
+print(greeting.count('l'))
 
 # 7. find(): This method returns the index of the first occurrence of a substring in a string. If the substring is not found, it returns -1.It takes the substring as an argument and returns an integer representing the index of the first occurrence.
 
-# print(greeting.find('hello'))
+print(greeting.find('hello'))
 
-# print(greeting.find('l'))
+print(greeting.find('l'))
 
-# print(greeting.find('q'))
+print(greeting.find('q'))
 
 # 8.index(): THis method will also return the index  of the string but if string does not exist then it will through the error.
 
 # print(greeting.index("hello"))
 
 # 9.endswith/startswith : It will give true or false on the basis of existence of character in string.
-# print(greeting.startswith("hello"))
-# print(greeting.endswith("TYagi"))
+print(greeting.startswith("hello"))
+print(greeting.endswith("gi"))
 
 # 10 isalnum : It check whether given string is alphanumeric or not.
 
@@ -104,12 +106,12 @@ print(greeting.isdigit())
 # as we know that strings are immutable in python, so the original string remains unchanged after using the replace() method. If you want to update the original string, you need to assign the result of the replace() method back to the original variable.
 
 
-# wish='morning'
-# name='rudrakshi'
+wish='morning'
+name='rudrakshi'
 
 # Concatenation: You can concatenate strings using the + operator. This allows you to combine multiple strings into a single string.
 
-# message = wish + ", " + name + "!"
+message = wish + ", " + name + "!"
 # print(message.upper())
 
 # or by using f-string formatting, which is a more concise and readable way to format strings in Python. It allows you to embed expressions inside string literals using curly braces {}.
@@ -119,10 +121,12 @@ print(greeting.isdigit())
 
 # 12. split(): This method splits a string into a list of substrings based on a specified delimiter. By default, it splits the string at whitespace characters (spaces, tabs, newlines). It takes an optional argument that specifies the delimiter to use for splitting.
 
-# message=(message.split(" "))
+message=(message.split(" "))
 
-# message="-".join(message)
-# print(message)
+message="-".join(message)
+print(message)
+
+
  # it will join the list of substrings into a single string, using the specified delimiter (in this case, a hyphen) between each substring.
 
 
