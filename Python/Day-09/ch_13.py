@@ -1,69 +1,112 @@
-# Exception Handling
+#  Exception Handling in Python
 
-# Error  Vs Exception
+#  There are two stages where error may happen in a program:
 
-# Error are something that is unfixable like syntaxerror , Indentation error , taberror.
-
-# Exceptions are something that can be handleable (i.e yhat can be fixed or handle) like ZeroDivisionError , Typeerror, valueerror , filenotfounderror ) by using try,except,else,finally,raise.
-
-# Syntaxerror example
-
-# a="Do not fry my mind "bro" " 
-# print(a)
+#    1.During compilation - Syntax errors
+#    2.During execution - Exceptions
 
 
-# Indentation error
-
-# if(True):
-# print("Hello")
-
-# Zero Division Error
-
-# a=10
-# b=int(input("Enter the value : "))  # 0
-# print(a/b)
+# Syntax Error  
 
 
-# Type error example
-# a=25
-# b="25"
-# c=a+b
-# print(c)
+# 1. Something in the program is not written according to the program grammar.
 
-# Value error
-# percentage=int(input("enter your percentage"))
-# print(percentage)
+# 2. Error is raised by the interpreter/compiler
 
-# Here's how you can handle the error ,using keyword like try,except,finally,else,raise.
-# Try: In this we write the block in which error can occured.
-# Except : In this we write the block which will run if error occured in try block (Handle the exception).
-# Error : In this we write the block which will run if error not occured.
-# Finally : The code written inside this block will always run whether error occured or not .
+# 3. You can solve it by rectifying the program
 
-a=int(input("Enter the value : "))
-b=int(input("Enter the value : ")) 
+
+# Example : 
+
+# print "My name is "name
+
+
+# Here is some common error that you may encounter in your program:
+
+# 1.IndexError : The IndexError is thrown when trying to access an item at an invalid index.
+
+# str1='Brownie'
+# print(str1[25]) 
+# IndexError: string index out of range
+
+
+# 2.ModuleNotFoundError : The ModuleNotFoundError is thrown when a module could not be found.
+
+# import randomss
+# print(randomss.randint(1, 10))
+# ModuleNotFoundError: No module named 'randomss'
+
+
+# 3. KeyError:  The KeyError is thrown when a key is not found in a dictionary.
+
+# d={"name": "John", "age": 30}
+# print(d["height"])  # KeyError: 'height'
+
+
+# 4. TypeError : The TypeError is thrown when an operation or function is applied to an object of an inappropriate type.
+# print(1 + 'a')
+
+
+# 5. ValueError :The ValueError is thrown when a function's argument is of an inappropriate type.
+# int("abc")
+
+
+# 6. NameError :The NameError is thrown when an object could not be found.
+
+# print(x)
+
+
+# 7. # AttributeError : The AttributeError is thrown when an attribute is not found in an object.
+# L = [1,2,3]
+# L.upper()
+
+
+
+
+# Exceptions
+
+# 1. If things go wrong during the execution of the program(runtime). It generally happens when something unforeseen has happened.
+# 2. Exceptions are raised by python runtime, You have to takle is on the fly
+
+
+# Examples
+
+# 1. Memory overflow
+# 2. Divide by 0 -> logical error
+# 3. Database error
+
+# Why we should handle exceptions?
+# 1. To prevent the user from seeing the ugly traceback.
+# 2.To prevent our code to seen and hacked by the user.
+
+# How to handle exceptions in Python?
+# 1. Using try and except blocks
+
+#  let's create file
+
+# with open('file.txt','w') as f:
+#     f.write("Is everything ok?")
+
+
+# # Try catch demo
+# try:
+#     with open('filessss.txt','r') as f:
+#      print(f.read())
+# except:
+#    print("File not found")     
+    
+# Catching specific exception
 
 try:
-    print(a/b)
+    with open('filesssss.txt','r') as f:
+     print(f.read())
 
-except Exception as err:
-    print(f"Sorry an error occured as {err}")
-else:
-    print("No error occured")    
+     print(x)
+except FileNotFoundError:
+   print("File not found")
+except NameError :
+   print('NameError: x is not defined')
 
+# 2. Using finally block
+# 3. Using else block
 
-finally:
-    name=input("Tell your name :- ")    
-    print(f"Hello your name is {name}")
-
-
-# raise : Used to manually throw your own Exception.
-
-# age=int(input("Enter Your age : "))
-
-# if(age>=18):
-#     raise TypeError("You are not eligible to make licsence")
-
-
-
-        

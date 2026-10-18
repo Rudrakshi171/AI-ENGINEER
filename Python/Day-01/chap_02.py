@@ -69,7 +69,8 @@ Every value in Python has a type that tells Python what kind of data it is and w
 
 # In python they are some 32 keywords.
 
-#python  store input as string bcz it is universal format all data type can conert from this. 
+#python  store input as string bcz it is universal format all data type can convert from this. 
+
 first=int(input("Enter first number : "))
 second=int(input("Enter second number : "))
 sum=first+second
@@ -77,3 +78,5 @@ print(sum)
 
 
 # literal are the raw value stored in the variable.
+
+

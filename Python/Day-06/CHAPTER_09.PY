@@ -63,7 +63,7 @@
 
 # # list method : And if you don't know the methods of list then you can use the dir() function to get the list of all the methods of list.
 
-# print(dir(list))
+print(dir(list))
 
 # # 1.append(): This method is used to add an item to the end of the list.
 

@@ -54,6 +54,7 @@
 # print(result)
 
 
+
 # 2.Default arguments : In this type of argument, the parameters are assigned default values. If the function is called without passing any value for that parameter, the default value will be used. and if a value is passed, it will override the default value.
 
 # And also if you want to use default arguments, you must define them after the non-default arguments. Otherwise, you will get a syntax error.
@@ -65,8 +66,9 @@
 # result=mul(1,2,3,4)
 # print(result)
 
-#This one will give an error because the default argument is not defined after the non-default arguments.
-#  def sum(a,b,c=4,d):
+# This one will give an error because the default argument is not defined after the non-default arguments.
+
+# def sum(a,b,d,c=8):
 #    return a+b+c+d
 
 # result=sum(1,2,3,4)
@@ -76,12 +78,12 @@
 
 # 3. Keyword arguments : In this type of argument, the values are passed to the function using the parameter names. This allows you to pass the values in any order, as long as you specify the parameter names.
 
+ # Keyword arguments 
 
 # def greet(name,age):
 #     print(f"Hello {name}, you are {age} years old.")
 
-# greet(age=25,name="John")  # Keyword arguments    
-
+# greet(age=25,name="John") 
 
 # Note: In this also if you want to use keyword arguments, you must define them after the non-keyword arguments. Otherwise, you will get a syntax error.
 
@@ -92,26 +94,44 @@
 
 #  *args is used to pass a variable number of non-keyword arguments to a function. It allows you to pass any number of arguments to the function, and they will be collected into a tuple.
 
+
 # def multiply(a,b):
-#     return a*b
+#     return a*b 
 
-# result=multiply(4,6)  
+# result=multiply(2,3,4,5,6)  
 
-# print(result)  # Output: 24  
+# print(result)
+
+ 
+
+
+
+
+
 # now if someone  said you to make a function that can take as much input as they want and multiply them all, then we can use *args to achieve that.
 
 # def multiply(*args):
 
 #     product=1
-
 #     for i in args:
 #         product*=i
-
-
 #     return product
 
 # multiply_result=multiply(2,3,4,5,4,2,10)
-# print(multiply_result)  # Output: 2400
+# print(multiply_result) 
+ 
+
+# example 2
+# def table(*args):
+    
+#     for i in args:
+#         for j in range(1,11):
+#             print(i,"*",j,"=",i*j)
+
+
+
+
+# table(2,3,4,5,6,7,8,9,10)
 
 
 # Getting documentation of a function
@@ -171,29 +191,44 @@
 # a(5)
 # print(type(a))  # Output: <class 'function'>
 
+# Normal function
+
+
+# def square(x):
+#     return x**2
+
+
+# num=int(input("Enter the number : "))
+# print(square(num))
+
+
+
+
 #  lambda function : A lambda function is a small anonymous(means which do not have a name) function 
 
 # syntax of lambda function -> lambda arguments : expression
 
 # example of lambda function
 # 1.
-square=lambda a:a**2
-print(square(5))  # Output: 25
+# square=lambda a:a**2
+# print(square(5))  
 
-# 2.
+# # 2.
 
 sum=lambda a,b:a+b
-print(sum(5,6))  # Output: 11
+print(sum(5,6)) 
 
-# 3.
 
-a=lambda s1:'a' in s1
-print(a("Rudra"))
 
-# 4.
+# # 3.
 
-b=lambda s1:'even' if s1%2==0 else 'odd'
-print(b(5))  # Output: odd
+# a=lambda s1:'a' in s1
+# print(a("Rudra"))
+
+# # 4.
+
+# b=lambda s1:'even' if s1%2==0 else 'odd'
+# print(b(5))  # Output: odd
 
 
 
@@ -231,13 +266,14 @@ print(b(5))  # Output: odd
 
 
 
-def trasformation(f,l):
-    new_list=[]
-    for i in l:
-        new_list.append(f(i))
-    return new_list
+# def trasformation(f,l):
+#     new_list=[]
+#     for i in l:
+#         new_list.append(f(i))
+#     return new_list
 
-print(trasformation(lambda x: x**2, [1,2,3,4,5]))  # Output: [1, 4, 9, 16, 25]
+# print(trasformation(lambda x: x**2, [1,2,3,4,5]))
+  # Output: [1, 4, 9, 16, 25]
 
 
 # Here are three higher order functions in Python: map(), filter(), and reduce().
@@ -260,7 +296,9 @@ print(trasformation(lambda x: x**2, [1,2,3,4,5]))  # Output: [1, 4, 9, 16, 25]
 # filter : IT is a built-in function that takes a lambda function and an iterable as arguments and applies the function to each item in the iterable, returning a new iterable (filter object) with only the items that return True. The filter() function is often used to filter data based on certain conditions.
 
 
-list(filter(lambda x:x%2==0,[1,2,3,4,5,6,7,8,9]))  # Output: [2, 4, 6, 8]
+# list(filter(lambda x:x%2==0,[1,2,3,4,5,6,7,8,9]))  # Output: [2, 4, 6, 8]
+
+
 
 
 # reduce: It is a built-in function that takes a lambda function and an iterable as arguments and applies the function cumulatively to the items in the iterable, returning a single value.
@@ -268,11 +306,16 @@ list(filter(lambda x:x%2==0,[1,2,3,4,5,6,7,8,9]))  # Output: [2, 4, 6, 8]
 
 #  The reduce() function is often used to perform calculations on a list of numbers or to combine data in a specific way. 
 
+# reduce()
+
 # The reduce() function is not available in Python 3 by default, but it can be imported from the functools module.
 
 
-import functools
+# import functools
 
-functools.reduce(lambda x,y:x+y,[1,2,3,4,5])  # Output: 15
+# print(functools.reduce(lambda x,y:x+y,[1,2,3,4,5]) ) 
 
-functools.reduce(lambda x,y:x*y,[1,2,3,4,5])  # Output: 120
+# print(functools.reduce(lambda x,y:x*y,[1,2,3,4,5]))  
+
+
+

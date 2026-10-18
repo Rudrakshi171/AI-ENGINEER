@@ -16,7 +16,7 @@
 # print(type(t1))
 
 
-# as we  know that tules are immutable , so it only have two methods count() and index().
+# as we  know that tuples are immutable , so it only have two methods count() and index().
  
 # empty tuple 
 t1=()

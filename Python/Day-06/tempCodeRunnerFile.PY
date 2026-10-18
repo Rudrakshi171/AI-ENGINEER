@@ -1,6 +1,2 @@
-
-# l2.sort() # for ascending order
-# print(l2)
-
-# l2.sort(reverse=True) # for descending order
-# print(l2)
+map(lambda x:x**2,[1,2,3,4,5])  
+list(map(lambda x:x**2,[1,2,3,4,5]))

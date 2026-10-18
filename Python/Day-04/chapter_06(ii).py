@@ -168,3 +168,22 @@
 #         symbols += 1
 
 # print(f"Letters={letters}, Digits={digits}, Symbols={symbols}")
+
+
+# enumerate() is used when you need both the index and the value while looping.
+
+# fruits = ["apple", "banana", "mango"]
+
+# for index, fruit in enumerate(fruits):
+#     print(index, fruit)
+
+
+# 4. zip()
+
+# zip() is used to loop through two or more sequences together.
+
+# names = ["Aman", "Riya", "Rahul"]
+# marks = [80, 90, 75]
+
+# for name, mark in zip(names, marks):
+#     print(name, mark)

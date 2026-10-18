@@ -74,12 +74,29 @@ print(345!=345)
 
 # Bitwise Operator
 
-print(2 & 4)  # Bitwise and
-print(2 | 4)  # Bitwise or
-print(2 ^ 4)  # Bitwise Xor
+# Bitwise and : In this first we convert individual into binary, we compare each value of one to another , if both true then it will be true else false.
+
+print(2 & 4)  
+
+
+ # Bitwise or:In this first we convert individual into binary, we compare each value of one to another , if one of them is  true then it will be true else false.
+print(2 | 4) 
+
+# Bitwise Xor : In this first we convert individual into binary, we compare each value of one to another , if both bits are different it give true(1) else 0.
+print(2 ^ 4) 
+
+
 print( ~3) # Bitwise Not
-print(2 >> 4) # Bitwise left
-print(2<<4) # Bitwise Right
+
+
+ # Bitwise Right: In this after binary conversion of 2 i.e 0010 we will shift it to right for four times then final will be output. 
+  
+print(2 >> 4)
+
+
+
+ # Bitwise left : vice versa of right.
+print(2<<4)
 
 
 # Membership Operator (in,not in): It tell the following thing is inside or not.
