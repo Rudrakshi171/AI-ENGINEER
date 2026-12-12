@@ -1,5 +1,5 @@
 # What is numpy ?
-#  NumPy is a Python library used for working with arrays.It also has functions for working in domain of linear algebra, fourier transform, and matrices.
+# NumPy is a Python library used for working with arrays.It also has functions for working in domain of linear algebra, fourier transform, and matrices.
 
 
 
@@ -8,6 +8,7 @@
 
 # Why use numpy ?
 # In Python we have lists that serve the purpose of arrays, but they are slow to process.
+
 
 # NumPy aims to provide an array object that is up to 50x faster than traditional Python lists.
 

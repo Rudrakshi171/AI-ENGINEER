@@ -97,16 +97,215 @@
     
 # Catching specific exception
 
-try:
-    with open('filesssss.txt','r') as f:
-     print(f.read())
+# try:
+#     with open('filesssss.txt','r') as f:
+#      print(f.read())
 
-     print(x)
-except FileNotFoundError:
-   print("File not found")
-except NameError :
-   print('NameError: x is not defined')
+#      print(x)
+# except FileNotFoundError:
+#    print("File not found")
+# except NameError:
+#    print('NameError: x is not defined')
+# except Exception as e:
+#    print("An error occurred:", str(e))   
 
 # 2. Using finally block
+# We used to write that code which we want to execute whether exception occurs or not in the finally block.
+
+ 
 # 3. Using else block
+
+# try:
+#     with open('file.txt','r') as f:
+#         print(f.read())
+# except FileNotFoundError:
+#     print("File not found")
+# except Exception as e:
+#     print("An error occurred:", str(e))
+
+
+# else:
+#     print("File read successfully")
+
+# Else block is executed when there is no exception in the try block. It is optional.
+
+
+# Raise block : Used to throw an exception if a condition is not met. It is used to create custom exceptions.It is like throw in java.
+
+
+# class Bank:
+
+#     def __init__(self,balance):
+#         self.balance=balance
+
+#     def withdraw(self,amount):
+#         if amount<0:
+#             raise Exception("Amount cannot be negative")    
+
+#         if self.balance<amount:
+#             raise Exception("Insufficient balance") 
+
+#         self.balance-=amount
+
+# obj=Bank(10000)
+
+# try:
+#     obj.withdraw(15000)
+# except Exception as e:
+#     print("Error:", str(e))
+
+# else:
+#     print("Withdrawal successful. Remaining balance:", obj.balance)        
+
+
+
+# Creating custom exception class
+
+# Note : Custom exception class should be inherited from the base class Exception.
+
+# class Myexception(Exception):
+#     def __init__(self,message):
+#         print(message)
+
+    
+
+
+# class Bank:
+#     def __init__(self,balance):
+#         self.balance=balance
+
+#     def withdraw(self,amount):
+#         if(amount<0):
+#             raise Myexception("Amount cannot be negative")
+
+#         if(self.balance<amount):
+#             raise Myexception("Insufficient balance")
+
+#         self.balance-=amount
+
+# obj=Bank(100000)
+
+# try:
+#     obj.withdraw(-15000000)
+
+# except Myexception as e:
+#     pass
+
+# else:
+#     print(obj.balance)
+
+
+
+# ques1 :  Exception Handling — ATM Withdrawal
+# Difficulty: Easy to Medium
+
+# Create a Python program for an ATM withdrawal system.
+# 1. Create a class Bank with an attribute balance.
+# 2. Create a method withdraw(amount) that deducts the amount from the balance.
+# 3. Handle these exceptions:
+#    - If the withdrawal amount is greater than the balance, display "Insufficient balance".
+#    - If the user enters a non-numeric amount, handle the ValueError.
+# 4. Use else to display the remaining balance if the withdrawal is successful.
+# 5. Use finally to display "Thank you for using our ATM" whether an exception occurs or not.
+
+
+
+# class Bank:
+#     def __init__(self,balance):
+#         self.balance=balance
+
+#     def withdraw(self,amount):
+
+
+#         if (type(amount)!=int and type(amount)!=float):
+#                     raise ValueError("Amount must be a number") 
+
+
+#         if amount<0:
+#                     raise Exception("Amount cannot be negative") 
+        
+
+
+#         if self.balance<amount:
+#             raise Exception("Insufficient balance")
+
+
+        
+
+
+#         else:
+#             self.balance-=amount
+#             return self.balance
+
+
+
+# obj1=Bank(1000)
+# try:
+#     obj1.withdraw("abc")
+
+# except Exception as e:
+#     print("Error:", str(e))
+
+# finally:
+#     print("Thank you for using our ATM")
+
+
+# Q2. Custom Exception — Student Marks Validation
+# Difficulty: Medium
+
+# Create a custom exception class named InvalidMarksError for a student marks validation program.
+# 1. The custom exception class must inherit from Exception.
+# 2. Create a class Student with attributes name and marks.
+# 3. Create a method validate_marks() that:
+#    - Raises InvalidMarksError if marks are less than 0.
+#    - Raises InvalidMarksError if marks are greater than 100.
+#    - Otherwise, displays "Marks are valid".
+# 4. Use try and except to handle the custom exception.
+# 5. Use else to display the student's name and marks if validation succeeds.
+
+
+class InvalidMarksError(Exception):
+    def __init__(self,message):
+        print(message)
+
+
+
+class Student:
+    def __init__(self,name,marks):
+        self.name=name
+        self.marks=marks
+
+    def validate_marks(self):
+        if self.marks<0:
+            raise InvalidMarksError("Marks cann't be less than 0")
+
+        if(self.marks>100):
+            raise InvalidMarksError("Marks cann't greater than 100")
+
+        if(self.marks>=0 and self.marks<=100):
+          print("Marks are valid")
+          print("Name : " ,self.name,"Marks :",self.marks)
+
+        
+
+            
+
+
+
+
+obj=Student("Arush",-100)
+
+
+try:
+    obj.validate_marks()
+
+except InvalidMarksError as e:
+    print(str(e))    
+
+
+
+
+
+
+
 

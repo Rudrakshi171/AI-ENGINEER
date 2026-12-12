@@ -4,74 +4,51 @@
 # "Data" "Science" "Mentorship" "Program" 
 # "By" "CampusX"
 
-# print("Data","Science","Mentorship","Program","By","Campusx",sep="-")
+# print("Data","Science","Mentorship", "Program","by" ,"CampusX",sep="-")
 
 
 # Q2:- Write a program that will convert celsius value to fahrenheit.
-# celcius=int(input("Enter the value of celcius : "))
 
-# fahrenheit=( (celcius*9)/5 ) + 32
 
-# print(f"Fahrenheit is {fahrenheit}F")
+# cel=float(input("Enter temperature in celcius : "))
+
+# far=(cel * 1.8)+32
+# print("Temperature in fahrenheit is : ",far)
 
 
 # Q3:- Take 2 numbers as input from the user.Write a program to swap the numbers without using any special python syntax.
 
-# a=int(input("Enter the number : "))
-# b=int(input("Enter the number : "))
-# c=a
-# a=b
-# b=c
-# print(f"The value of a is {a}")
-# print(f"The value of b is {b}")
 
+# a=input("Enter first number : ")
+# b=input("Enter second number : ")
+# print("Before swapping : a = ",a," b = ",b)
+# temp=a
+# a=b
+# b=temp
+# print("After swapping : a = ",a," b = ",b)
 
 # Q4:- Write a program to find the euclidean distance between two coordinates.Take both the coordinates from the user as input.
 
+# x1=int(input("Enter x1 coordinate : "))
+# y1=int(input("Enter y1 coordinate : "))  
+# x2=int(input("Enter x2 coordinate : "))
+# y2=int(input("Enter y2 coordinate : "))  
 
-# import math
-# x1=int(input("Enter the first value of x coordinate : "))
-# x2=int(input("Enter the second value of x coordinate : "))
-
-# y1=int(input("Enter the first value of y coordinate : "))
-# y2=int(input("Enter the second value of y coordinate : "))
+# d=(x2-x1)**2 + (y2-y1)**2
+# euclidean_distance=d**0.5
+# print("Euclidean distance between the two coordinates is : ",euclidean_distance)
 
 
-# d=math.sqrt((x2-x1)**2 + (y2-y1)**2)
+# Q5:- Write a program to find the simple interest when the value of principle,rate of interest and time period is provided by the user
 
-# print(f"the euclidean distance between two coordinates is {d}")
+# p=float(input("Enter principle amount : "))
+# r=float(input("Enter rate of interest : "))
+# t=float(input("Enter time period : "))
+# s_i=(p*r*t)/100
+# print("Simple interest is : ",s_i)
+
 
 
 # Q6:- Write a program that will tell the number of dogs and chicken are there when the user will provide the value of total heads and legs.
-# For example: Input: heads -> 4 legs -> 12
-# Output: dogs -> 2 chicken -> 2
-# heads=int(input("Enter total number of heads : "))
-# legs=int(input("Enter total number of legs : "))
-
-
-# dogs=(legs-(heads*2))//2
-# chicken=(heads-dogs)
-
-
-# print(f"The number of dogs are {dogs}")
-# print(f"The number of chicken are {chicken}")
-
-
-# Q8:- Given the first 2 terms of an Arithmetic Series.Find the Nth term of the series. Assume all inputs are provided by the user.
-# a=int(input("Enter the first term : "))
-# b=int(input("Enter the second term : "))
-# n=int(input("Enter the term you want to find : "))
-
-# d=b-a
-# an=a+(n-1)*d
-# print(f"term is {an}")
-
-
-
-
-
- 
-
-
 
 
